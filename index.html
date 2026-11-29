@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Toque Corneta</title>
+    <meta name="description" content="Ouça rapidamente os principais toques de corneta usados em formações e cerimônias. Site simples, rápido e compatível com celular.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/config.js"></script>
+    <script>
+        // Carrega o script do AdSense com o Client ID dinâmico
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + getAdSenseClientId();
+        script.crossOrigin = 'anonymous';
+        document.head.appendChild(script);
+    </script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Prova Ordem Unida</h1>
+        </header>
+
+        <!-- Anúncio no topo -->
+        
+
+        <main>
+            <div id="list" class="list"></div>
+            <div class="ads-container">
+                <ins class="adsbygoogle"
+                    style="display:block"
+                    data-ad-client=""
+                    data-ad-format="auto"
+                    data-full-width-responsive="true"></ins>
+                
+            </div>
+        </main>
+
+        
+        
+    </div>
+
+    <!-- Rodapé com LinkedIn e GitHub -->
+    <footer>
+        <p>Dev <strong>Luiz Alberto</strong></p>
+        <div>
+            <a href="https://www.linkedin.com/in/luiz-ux" target="_blank">
+                <img src="assets/images/linkedin.svg" alt="LinkedIn">LinkedIn
+            </a>
+            <a href="https://www.instagram.com/luiz_ux/" target="_blank">
+                <img src="assets/images/instagram.svg" alt="Instagram">Instagram
+            </a>
+                        
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/cookie-consent.js"></script>
+    <script>
+        // Preenche os data-ad-client dinamicamente
+        document.addEventListener('DOMContentLoaded', function() {
+            const adElements = document.querySelectorAll('[data-ad-client=""]');
+            adElements.forEach(element => {
+                element.setAttribute('data-ad-client', getAdSenseClientId());
+            });
+        });
+    </script>
+</body>
+</html>
