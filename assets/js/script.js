@@ -11,6 +11,10 @@ const SOUNDS = [
 	{ id: 'ombro_arma', label: 'Ombro Arma' },
 	{ id: 'descansar_arma', label: 'Descansar Arma' },
 	{ id: 'ordinario_marche', label: 'Ordinário Marche' },
+	{ id: 'olhar_a_direita', label: 'Olhar a Direita' },
+	{ id: 'olhar_a_esquerda', label: 'Olhar a Esquerda' },
+	{ id: 'olhar_frente', label: 'Olhar Frente' },
+
 ];
 
 let currentAudio = null;
